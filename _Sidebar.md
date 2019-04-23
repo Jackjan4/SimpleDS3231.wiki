@@ -1,6 +1,8 @@
 ### Documentation
 - Getting Started
-- Problems with the cheap boards from eBay & Aliexpress
+- Problems with the cheap boards from eBay & Aliexpress!
+- Power consumption & Low Power tips
+- 
 
 **Alarms**
 - Introduction
