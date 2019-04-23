@@ -1,5 +1,6 @@
 ### Documentation
 - Getting Started
+- Problems with the cheap boards from eBay & Aliexpress
 
 **Alarms**
 - Introduction
@@ -9,3 +10,6 @@
 
 **Square Wave Output**
 - Introduction
+
+**Temperature sensor**
+- How to use
