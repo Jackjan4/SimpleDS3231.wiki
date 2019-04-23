@@ -1,6 +1,6 @@
 ### Documentation
 - Getting Started
 
-Alarms
+**Alarms**
 - Introduction
 - 
