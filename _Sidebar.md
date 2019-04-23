@@ -7,5 +7,5 @@
 - Use Interrupts
 - Further Information
 
-** Square Wave Output**
+**Square Wave Output**
 - Introduction
