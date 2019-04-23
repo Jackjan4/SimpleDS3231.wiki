@@ -4,6 +4,10 @@
 - Power consumption & Low Power tips
 - 
 
+**Basics**
+- Setting the current time
+- Get time
+
 **Alarms**
 - Introduction
 - Setting & Checking Alarms
