@@ -5,6 +5,9 @@ The cheap DS3231  that are available on eBay or Aliexpress for around $5 (the bo
 
 **The battery charging circuit**
 
+***
+
+
 First, there is the battery charging circuit. Many people don't know that, but this module includes a charging circuit for lithium coin cell batteries. Some people reported that their DS3231-module came shipped with one of these, but most of them don't include these batteries. Normally, people would just insert an alkaline coin cell battery (a CR2032), which **cannot** be recharged. Thus, the charging circuit will decrease the battery life because the batteries are not made for recharging and recharging can damage them!
 So, if you plan to insert ordinary coin cell batteries into the module you have to remove the charging circuit:
 
