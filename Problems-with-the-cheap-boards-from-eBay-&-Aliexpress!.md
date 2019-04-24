@@ -2,4 +2,7 @@ The cheap DS3231  that are available on eBay or Aliexpress for around $5 (the bo
 
 <img src="https://www.makerlab-electronics.com/my_uploads/2016/07/ds3231-rtc-at24c32-eeprom-1.jpg" width="400" height="380">
 
+
 **The battery charging circuit**
+
+First, there is the battery charging circuit. Many people don't know that, but this module includes a charging circuit for lithium coin cell batteries. Some people reported that their DS3231-module came shipped with one of these, but most of them don't include these batteries. Normally, people would just insert an alkaline coin cell battery (a CR2032), which **cannot** be recharged. Thus, the charging circuit will decrease the battery life because the batteries are not made for recharging and recharging can damage them!
