@@ -24,4 +24,4 @@ So, if you plan to insert ordinary coin cell batteries into the module you have 
 
 (This modification must only be done if you want to run the module just from battery and want to keep the alarm interrupt working)
 
-The module contains a resistor pack that will pull-up the SCL, SDA, SQW and 32K pins to VCC. Thus, you can for example just check the pin states by using digitalRead(SQW) and it would return 1 if SQW pin is active and 0 if not.
+The module contains a resistor pack that will pull-up the SCL, SDA, SQW and 32K pins to VCC. Thus, you can for example just check the pin states by using digitalRead(SQW) and it would return 1 if SQW pin is active and 0 if not. However, in the situation where you want to power the module from battery and don't have the VCC connected, these pins aren't working anymore. To fix this we have to remove the resistor pack that is shown in the picture below. This can also be done with a fine soldering tip or by gently using a sharp plier.
