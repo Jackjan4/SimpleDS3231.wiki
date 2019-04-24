@@ -20,4 +20,6 @@ So, if you plan to insert ordinary coin cell batteries into the module you have 
 
 ***
 
-**The Pullup Resistor pack***
+**The Pullup Resistor pack**
+(This modification must only be done if you want to run the module just from battery and want to keep alarm interrupt working)
+The module contains a resistor pack that will pull up the SCL, SDA, SQW and 32K pins to VCC. Thus, you can for example just check the pin states by using digitalRead(SQW) and it would return 1 if 
