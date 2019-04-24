@@ -1,5 +1,5 @@
 ### Documentation
-- [Getting Started]()
+- [Getting Started](https://github.com/Jackjan4/SimpleDS3231/wiki/Getting-Started)
 - Code Reference
 - Problems with the cheap boards from eBay & Aliexpress!
 - Power consumption & Low Power tips
