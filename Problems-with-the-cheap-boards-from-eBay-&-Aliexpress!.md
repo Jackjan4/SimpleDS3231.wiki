@@ -10,4 +10,4 @@ So, if you plan to insert ordinary coin cell batteries into the module you have 
 
 To do this, the resistor, that is is shown in the picture below, has to be removed. If you have a soldering iron with a fine tip you can just desolder it. Otherwise it can also be removed by using a sharp plier. However, when using a plier, removing should be done gently because to much pressure can damage the board or the circuitry. By removing the resistor the charging circuit is interrupted, since the resistor is directly connected to VCC of the module and the battery plus. (Removing the charging circuit may also reduce power consumption of the board but this must be confirmed in the future (TODO))
 
-<img src="https://i.ibb.co/0KNK4GP/ds3231-high-precision-real-time-clock-module-bottom.jpg" width="700" height="250">
+<img src="https://i.ibb.co/0KNK4GP/ds3231-high-precision-real-time-clock-module-bottom.jpg" width="600" height="300">
