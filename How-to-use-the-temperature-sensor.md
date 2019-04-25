@@ -28,3 +28,5 @@ void loop() {
 }
 
 ```
+
+It couldn't get easier!
