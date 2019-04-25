@@ -22,4 +22,9 @@ void setup() {
    double tempF = rtc.getTemperatureFahrenheit();
 }
 
+
+void loop() {
+
+}
+
 ```
