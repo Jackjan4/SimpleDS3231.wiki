@@ -26,4 +26,4 @@ So, if you plan to insert ordinary coin cell batteries into the module you have 
 
 The module contains a resistor pack that will pull-up the SCL, SDA, SQW and 32K pins to VCC. Thus, you can for example just check the pin states by using digitalRead(SQW) and it would return 1 if SQW pin is active and 0 if not. However, in the situation where you want to power the module from battery and don't have the VCC connected, these pins aren't working anymore. To fix this we have to remove the resistor pack that is shown in the picture below. This can also be done with a fine soldering tip or by gently using a sharp plier.
 
-<img src="https://raw.githubusercontent.com/Jackjan4/SimpleDS3231/master/res/ds3231-high-precision-real-time-clock-module-bottom.webp.jpg" width="400" height="380">
+<img src="https://raw.githubusercontent.com/Jackjan4/SimpleDS3231/master/res/ds3231-high-precision-real-time-clock-module-bottom.webp.jpg" width="600" height="300">
