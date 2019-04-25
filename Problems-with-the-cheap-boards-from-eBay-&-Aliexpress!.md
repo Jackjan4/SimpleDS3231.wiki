@@ -48,3 +48,5 @@ pinMode(SQW_PIN, INPUT_PULLUP);
 ```
 
 **Note, that this measurement is NOT optional, you need to do this to get the SQW pin to work, but lets be honest, this little change shouldn't normally be a problem.**
+
+(Of course, if you are more advanced, you can also pullup these pins with a resistor to a VCC line, but if you already know how to do this, I don't need to explain...)
