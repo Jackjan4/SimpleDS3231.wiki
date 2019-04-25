@@ -19,4 +19,4 @@
 - Introduction
 
 **Temperature sensor**
-- How to use
+- [How to use](https://github.com/Jackjan4/SimpleDS3231/wiki/How-to-use-the-temperature-sensor)
