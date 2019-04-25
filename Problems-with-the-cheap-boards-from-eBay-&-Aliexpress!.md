@@ -27,3 +27,24 @@ So, if you plan to insert ordinary coin cell batteries into the module you have 
 The module contains a resistor pack that will pull-up the SCL, SDA, SQW and 32K pins to VCC. Thus, you can for example just check the pin states by using digitalRead(SQW) and it would return 1 if SQW pin is active and 0 if not. However, in the situation where you want to power the module from battery and don't have the VCC connected, these pins aren't working anymore. To fix this we have to remove the resistor pack that is shown in the picture below. This can also be done with a fine soldering tip or by gently using a sharp plier.
 
 <img src="https://raw.githubusercontent.com/Jackjan4/SimpleDS3231/master/res/ds3231-high-precision-real-time-clock-module-bottom.webp.jpg" width="600" height="300">
+
+After removing the resistor pack we have to take care of pulling these pins again up to some VCC. The library (because its using the Arduino Wire library) already takes care of the SCL and SDA pins, by using the internal pullups of the Arduino. However, you have to take care of the SQW pin for yourself, but that is actually quite easy.
+
+Normally, to read the SQW pin state you would do something the following:
+
+```c++
+...
+pinMode(SQW_PIN, INPUT);
+// Now we can read its state
+```
+
+
+But now wee need to use the internal pullup:
+
+```c++
+...
+pinMode(SQW_PIN, INPUT_PULLUP);
+// Now we can read its state
+```
+
+**Note, that this measurement is NOT optional, you need to do this to get the SQW pin to work, but lets be honest, this little change shouldn't normally be a problem.**
