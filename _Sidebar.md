@@ -3,7 +3,7 @@
 - [Code Reference](https://github.com/Jackjan4/SimpleDS3231/wiki/Code-Reference)
 - [Problems with the cheap boards from eBay & Aliexpress!](https://github.com/Jackjan4/SimpleDS3231/wiki/Problems-with-the-cheap-boards-from-eBay-&-Aliexpress!)
 - Power consumption & Low Power tips
-- [Datasheet](https://github.com/Jackjan4/SimpleDS3231/raw/master/ds3231_datasheet.pdf)
+- [Datasheet](https://github.com/Jackjan4/SimpleDS3231/blob/master/ds3231_datasheet.pdf)
 
 **Basics**
 - Setting the current time
