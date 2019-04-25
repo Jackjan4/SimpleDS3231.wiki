@@ -4,7 +4,7 @@ Luckily the DS3231 also allows us to read data from the sensor and get the curre
 
 Reading the current temperature is very easy and self-explaining:
 
-```
+```c++
 #include "DS3231.h"
 
 DS3231 rtc;
