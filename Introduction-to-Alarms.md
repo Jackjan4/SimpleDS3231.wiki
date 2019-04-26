@@ -4,4 +4,4 @@ However, the two alarms don't have identical features. While Alarm 1 has a resol
 
 Also note that both alarms only support limited possibilities to tell them when they should "ring". It is perfectly possible to tell them for example "ring at Mondays 12pm" or "ring every hour", but you cannot set them to "ring every 15 minutes". However, you could work around this by setting the alarm to "ring" every minute and read the minutes to check if you are in minute 15.
 
-Continue with reading on how to Set & check Alarms
+**Continue with reading on how to [Set & check Alarms](https://github.com/Jackjan4/SimpleDS3231/wiki/Setting-&-checking-Alarms)**
