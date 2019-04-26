@@ -10,7 +10,7 @@
 - Get time
 
 **Alarms**
-- Introduction
+- [Introduction](https://github.com/Jackjan4/SimpleDS3231/wiki/Introduction-to-Alarms)
 - Setting & Checking Alarms
 - Use Interrupts
 - Further Information
