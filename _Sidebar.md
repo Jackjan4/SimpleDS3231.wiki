@@ -11,7 +11,7 @@
 
 **Alarms**
 - [Introduction](https://github.com/Jackjan4/SimpleDS3231/wiki/Introduction-to-Alarms)
-- Setting & Checking Alarms
+- [Setting & Checking Alarms](https://github.com/Jackjan4/SimpleDS3231/wiki/Setting-&-checking-Alarms)
 - Use Interrupts
 - Further Information
 
